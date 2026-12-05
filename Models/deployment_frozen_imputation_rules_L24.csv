@@ -1,0 +1,21 @@
+"model","source_predictor","deterministic_fill_value","fill_type","missingness_indicator_in_model"
+"M12_L24","age",70.3830489252483,"MIMIC median",FALSE
+"M12_L24","female",0,"MIMIC mode",FALSE
+"M12_L24","m12_ph",7.33,"MIMIC median",FALSE
+"M12_L24","m12_pco2",48,"MIMIC median",FALSE
+"M12_L24","m12_hr_median_6_12h",83,"MIMIC median",TRUE
+"M12_L24","m12_rr_last_by_12h",20,"MIMIC median",TRUE
+"M12_L24","m12_spo2_median_6_12h",97,"MIMIC median",TRUE
+"M12_L24","m12_gcs_last_by_12h",10,"MIMIC median",TRUE
+"M12_L24","m12_bun_last_by_12h",22,"MIMIC median",TRUE
+"M12_L24","imv_status_12h",0,"MIMIC mode",FALSE
+"M24_L24","age",70.3830489252483,"MIMIC median",FALSE
+"M24_L24","female",0,"MIMIC mode",FALSE
+"M24_L24","m24_ph",7.34,"MIMIC median",FALSE
+"M24_L24","m24_pco2",47,"MIMIC median",FALSE
+"M24_L24","m24_hr_median_12_24h",84.5,"MIMIC median",TRUE
+"M24_L24","m24_rr_last_by_24h",20,"MIMIC median",TRUE
+"M24_L24","m24_spo2_median_12_24h",96,"MIMIC median",TRUE
+"M24_L24","m24_gcs_last_by_24h",12.5,"MIMIC median",TRUE
+"M24_L24","m24_bun_last_by_24h",23,"MIMIC median",TRUE
+"M24_L24","imv_status_24h",0,"MIMIC mode",FALSE

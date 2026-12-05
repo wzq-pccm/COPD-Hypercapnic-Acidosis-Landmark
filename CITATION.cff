@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use the code accompanying this study, please cite this repository using the metadata below."
+type: software
+title: "Comparative prognostic performance of later versus earlier clinical information in ICU patients with COPD and documented hypercapnic acidosis: a paired landmark analysis with external validation"
+authors:
+  - family-names: Wang
+    given-names: Zeqiang
+  - family-names: Chen
+    given-names: Lingjia
+  - family-names: Chen
+    given-names: Jiangchuan
+  - family-names: Tan
+    given-names: Jianlong
+# Jianlong Tan is the corresponding author, as confirmed by the project owner.
+repository-code: "https://github.com/wzq-pccm/COPD-Hypercapnic-Acidosis-Landmark"
+# DOI and publication metadata must be added only when confirmed.
+# No paper publication date or software version is claimed.
